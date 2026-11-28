@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Embedded Content</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: #f7f7f5;
+    color: #1d1d1b;
+  }
+  header {
+    padding: 16px 24px;
+    background: #fff;
+    border-bottom: 1px solid #e2e2dc;
+  }
+  header h1 { margin: 0; font-size: 18px; font-weight: 600; }
+  header p  { margin: 4px 0 0; font-size: 14px; color: #6b6b66; }
+  main {
+    max-width: 1200px;
+    margin: 24px auto;
+    padding: 0 24px;
+  }
+  .embed-frame {
+    background: #fff;
+    border: 1px solid #e2e2dc;
+    border-radius: 10px;
+    overflow: hidden;
+    /* Keeps a 16:9 shape; change to e.g. 4 / 3, or remove and set a height on the iframe */
+    aspect-ratio: 16 / 9;
+  }
+  .embed-frame iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Page Title</h1>
+  <p>Optional description of the embedded content.</p>
+</header>
+
+<main>
+  <div class="embed-frame">
+    <!-- =========================================================
+         PASTE YOUR EMBED HERE
+         Replace the src URL below with your own, or replace the
+         whole <iframe> with the embed code a site gives you.
+         ========================================================= -->
+<iframe src="https://1drv.ms/x/c/cfdd6f897641cc96/IQQ8dph2M_UkS51aJbDHfSt7ATUs0WMJI7U4g_Nk8ZbyNMA" width="402" height="346" frameborder="0" scrolling="no"></iframe>
+  </div>
+</main>
+
+</body>
+</html>
