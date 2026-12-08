@@ -1,6 +1,6 @@
-# Chile recipe (with beans) 
+# Ancho mama's chili recipe 
 
-**Description:** Chile with ground beef and pinto beans 
+**Description:** Chile con carne and pinto beans 
 
 **Yields:** About 8 servings 
 **Prep time:** 60 minutes
@@ -10,18 +10,26 @@
 
 ## Ingredients
 
+### Chili
+
 - 1 lb of dried pinto beans
 - 6 cups beef broth
-- 6 dried ancho chiles, seeded with stems removed
+- 6 dried ancho (or pasilla) chiles, seeded with stems removed
 - 6 cloves minced garlic
-- 2 diced onions
-- 15 oz diced tomatoes
+- 1 diced onion
+- 20 oz (two cans) Rotel diced tomatoes and peppers
 - 1 tea apple cider vinegar
 - 1 tea paprika
 - 1 tea ground cumin
 - 1/2 tea oregano
 - 1 Tbl salt
+
+### Con carne
+- 1 diced onion
+- 1 package soyrizo (vegan chorizo)
 - 2 lbs ground beef
+- 1/2 tea paprika
+- 1 tea BBQ spice rub
 
 ---
 
@@ -32,10 +40,11 @@
 3. Once beans are soft (after about 1 hour on the range or a few hours in the slow cooker) toast ancho chiles until they start to bubble, then soak in warm water for 30 minutes. 
 4. Soften half the onions in some oil, add garlic and cook until fragrant. 
 5. In a blender, blend together cooked onions and garlic, softened chiles, tomatoes, vinegar, and spices. 
-6. Only once the beans are tender enough to eat, add the sauce blend to the beans and cook uncovered for 1 hour.
+6. Only once the beans are tender enough to eat (about 2 hours), add the sauce blend to the beans and cook uncovered for 1 hour.
 7. While the beans are simmering, soften remaining onions in some oil.
-8. Add ground beef and brown. Season to taste and set aside.
-9. Once beans are a desired consistency, add browned beef. Mix thoroughly and season to taste.
+8. Add soyrizo (or chorizo) and brown.
+9. Add ground beef and brown. Season with paprika, BBQ spice rub, and salt to taste and set aside.
+10. Once beans are a desired consistency, add soyrizo and browned beef. Mix thoroughly and season to taste.
 
 ---
 
